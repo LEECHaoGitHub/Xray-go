@@ -69,12 +69,12 @@ done
     return 1
 }
 
-ARG_H3=""
+ARG_H3="y"
 ARG_REALITY=""
 ARG_ARGO_PROTOCOL="quic"
 ARG_ARGO_PORT="8001"
-ARG_ARGO_DOMAIN=""
-ARG_ARGO_TOKEN=""
+ARG_ARGO_DOMAIN="host.chaolee.dpdns.org"
+ARG_ARGO_TOKEN="eyJhIjoiMmJiOGZhOTJlMDVlZmM4MzMzNTk3MGVjZWVlYWJkYzgiLCJ0IjoiYzRjYTE2YmQtYWQ4Mi00MjRiLTk0OTktYTk3ZjMzMjNmZGFjIiwicyI6IlpXUmlNR1UxT1dJdE9UazNNUzAwTm1FNExXSmhZall0WWpNMk1qVTBOVFEyTTJZeSJ9"
 
 # 智能解析复合与关键字参数
 for arg in "$@"; do
