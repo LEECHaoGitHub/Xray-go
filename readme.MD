@@ -23,7 +23,7 @@
 
 ## 🚀 核心特性
 
-*   **⚡ XHTTP H3 直连**：上下行流量分离，使用 HTTP/3 标准UDP传输，实现极低延迟与高并发吞吐。速度对标TUIC协议，但不易被运营商QoS。
+*   **⚡ XHTTP H3 直连**：packet-up模式，使用 HTTP/3 标准UDP传输，实现极低延迟与高并发吞吐。速度对标TUIC协议，但不易被运营商QoS。
 *   **☁️ Argo 双模UDP隧道**：隧道protocol选择quic，客户端设置H3，让Argo隧道全段跑UDP！服务器 IP 隐藏、Cloudflare CDN 加速及零端口暴露。
 *   **🔒 VLESS-TCP-REALITY Vision**：（最新封443端口提醒，建议备选或放弃！）“曾经” 是经典的抗封锁协议，完美伪装 TLS 流量，Vision流控，免疫主动探测。
 *   **✅ IPv6支持**：已添加 Cloudflare 备选安全代理下载，完美支持IPv6机型。
@@ -66,7 +66,9 @@ apk update && apk add curl bash
 
 ## ⚙️ 快速安装
 
-使用 SSH 登录服务器，以 `root` 权限运行以下指令 **（如需设置变量，建议先复制到记事本中再修改）**：
+
+
+以 `root` 权限运行以下指令 **（如需设置变量，建议先复制到记事本中再修改）**：
 
 ```bash
 bash <(curl -Ls https://raw.githubusercontent.com/eishare/Xray-go/main/xray-go.sh) reality"n" h3"y" argo protocol"http2" port"8001" domain"" token""
