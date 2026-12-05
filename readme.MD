@@ -104,7 +104,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/eishare/Xray-go/main/xray-go.s
 部署方案未达预期？请使用以下指令卸载：
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/eishare/Xray-go/main/uninstall.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/LEECHaoGitHub/Xray-go/refs/heads/altare-25565/uninstall.sh)
 ```
 
 ---
